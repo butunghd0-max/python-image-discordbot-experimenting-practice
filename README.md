@@ -96,6 +96,28 @@ Create a text channel called `#ai-gallery` in your Discord server — the bot wi
 
 ---
 
-## 📝 License
+## 📝 Disclaimer
 
-This is an experimental/practice project. Feel free to use and modify.
+This project is just **iseng-iseng doang** (just messing around for fun/practice) 😄. It's an experimental project to play around with AI image generation and Discord bots in Python.
+
+A more serious version will likely be built in **Node.js / JavaScript**, since I need to learn that for my **Computer Science IA**. Stay tuned!
+
+Feel free to use and modify this project however you'd like.
+
+---
+
+## 📚 References
+
+Discord.py. "Discord.py Documentation." _Read the Docs_, discord.py, 9 Mar. 2026, https://discordpy.readthedocs.io/en/stable/.
+
+Google. "Gemini API: Image Generation." _Google AI for Developers_, Google, 9 Mar. 2026, https://ai.google.dev/gemini-api/docs/image-generation.
+
+Google. "Google Gen AI Python SDK." _GitHub_, Google, 9 Mar. 2026, https://github.com/googleapis/python-genai.
+
+Google. "Google AI Studio: API Keys." _Google AI Studio_, Google, 9 Mar. 2026, https://aistudio.google.com/apikey.
+
+Pillow Contributors. "Pillow (PIL Fork) Documentation." _Read the Docs_, Pillow, 9 Mar. 2026, https://pillow.readthedocs.io/en/stable/.
+
+Sauber, Sven. "python-dotenv." _PyPI_, Python Software Foundation, 9 Mar. 2026, https://pypi.org/project/python-dotenv/.
+
+Discord. "Discord Developer Portal — Documentation." _Discord_, Discord Inc., 9 Mar. 2026, https://discord.com/developers/docs/intro.
