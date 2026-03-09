@@ -98,7 +98,7 @@ Create a text channel called `#ai-gallery` in your Discord server — the bot wi
 
 ## 📝 Disclaimer
 
-This project is just **iseng-iseng doang** (just messing around for fun/practice) 😄. It's an experimental project to play around with AI image generation and Discord bots in Python.
+This project is just **iseng-iseng doang** (just messing around for fun/practice) 😄. Just practicing how to incorporate APIs — the bot is essentially gluing the Discord API and Google Gemini API together.
 
 A more serious version will likely be built in **Node.js / JavaScript**, since I need to learn that for my **Computer Science IA**. Stay tuned!
 
